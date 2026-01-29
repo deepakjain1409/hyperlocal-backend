@@ -1,0 +1,17 @@
+# Hyperlocal Booking Backend
+
+## Overview
+This project implements a hyperlocal booking and courier allocation backend system.
+
+## Features
+- Strict order lifecycle enforcement
+- Automatic nearest courier assignment
+- Express delivery distance constraint
+- Concurrency-safe courier assignment
+- In-memory data storage
+
+## Tech Stack
+- Node.js
+- Express.js
+
+## How to Run
